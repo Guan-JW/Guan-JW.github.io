@@ -27,14 +27,16 @@ News
 
 <div class="news-container" markdown="1" tabindex="0" role="region" aria-labelledby="news">
 
+- 🎉 **2026.12:** Our paper [TetraMLA: A Runtime for Direct INT4 Multi-Head Latent Attention on Tensor Cores](#pub-tetramla) was accepted to **ASPLOS 2027**.
+- 🎉 **2026.12:** Our paper [µ-ZERO: ZERO-ANCHORED LOG COMPANDING FOR KV CACHE QUANTIZATION](#pub-mu-zero) was accepted to **ICLR 2027**.
+- 🎉 **2026.12:** Our paper [Losslessly Compressed Tensor Representations and Storage System Optimization for Large Language Model Inference](#pub-lossless-tensors) was accepted to **Acta Electronica Sinica**.
+- 🎉 **2026.11:** Our paper [MemRift: A Runtime for Efficient Lossless Compression in On-Device LLM Learning with Unified Memory](#pub-memrift) was accepted to **CGO 2027**.
+
 - 🔥 **2026.10:** Our TCC paper [Breaking the Edge: Enabling Efficient Neural Network Inference on Integrated Edge Devices](https://www.computer.org/csdl/journal/cc/2025/02/10959707/25LW8D6NirS) was recognized as both an **ESI Highly Cited Paper** and an **ESI Hot Paper**.
 - 🎉 **2026.10:** Our paper on [compressed model-state management for heterogeneous LLM fine-tuning with FlagScale](https://statesys2026.hotcrp.com/doc/statesys2026-paper7.pdf) was accepted to **StateSys 2026**, a non-archival workshop co-located with ACM SIGOPS ATC 2026.
 - 🎉 **2026.09:** Our demo paper [CEDAR: Compressed-Object Parallel Retrieval for Scalable AI Systems](https://doi.org/10.1145/3816891.3834853) was accepted to **ICPP 2026** and published in the workshop proceedings.
 - 🇸🇬 **2026.03:** Started a visiting scholar appointment at National University of Singapore, working on low-bit KV cache quantization and hardware/software co-designed LLM inference optimization.
 - 🎉 **2026.02:** Two papers were accepted to SIGMOD 2026, on efficient updates for rule-based compressed graphs and GPU-native learned lossless lightweight compression.
-- 🌟 **2025.11:** Awarded the NSFC Basic Research Scheme for PhD Students as principal investigator.
-- 🌟 **2025.11:** Selected for the Young Science and Technology Scientists Sponsorship Program by CAST - Doctoral Student Special Plan.
-- 🏅 **2025.04:** Received the Gold Medal with the Congratulations of the Jury at the Geneva International Exhibition of Inventions.
 
 </div>
 
@@ -44,6 +46,58 @@ News
 
 Publications
 ---
+
+<div class="paper-box" id="pub-tetramla">
+<div class="paper-box-image"><span class="badge">ASPLOS 2027</span></div>
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-title">TetraMLA: A Runtime for Direct INT4 Multi-Head Latent Attention on Tensor Cores</p>
+
+**Jiawei Guan**, Feng Zhang, Jiesong Liu, Xipeng Shen
+
+<p class="pub-venue">ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027. Accepted December 2026.</p>
+
+</div>
+</div>
+
+<div class="paper-box" id="pub-mu-zero">
+<div class="paper-box-image"><span class="badge">ICLR 2027</span></div>
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-title">µ-ZERO: ZERO-ANCHORED LOG COMPANDING FOR KV CACHE QUANTIZATION</p>
+
+**Jiawei Guan**, Feng Zhang, Jiesong Liu, Xipeng Shen
+
+<p class="pub-venue">International Conference on Learning Representations (ICLR), 2027. Accepted December 2026.</p>
+
+</div>
+</div>
+
+<div class="paper-box" id="pub-lossless-tensors">
+<div class="paper-box-image"><span class="badge">Acta Electronica Sinica</span></div>
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-title">Losslessly Compressed Tensor Representations and Storage System Optimization for Large Language Model Inference</p>
+
+<strong>Jiawei Guan</strong><sup>1,2,3</sup>, Feng Zhang<sup>1,2,3*</sup>, Qingfeng Tang<sup>4</sup>, Xiaoyong Du
+
+<p class="pub-venue">Acta Electronica Sinica. Accepted December 2026. * Corresponding author.</p>
+
+</div>
+</div>
+
+<div class="paper-box" id="pub-memrift">
+<div class="paper-box-image"><span class="badge">CGO 2027</span></div>
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-title">MemRift: A Runtime for Efficient Lossless Compression in On-Device LLM Learning with Unified Memory</p>
+
+**Jiawei Guan**, Feng Zhang, Jiesong Liu, Xipeng Shen
+
+<p class="pub-venue">IEEE/ACM International Symposium on Code Generation and Optimization (CGO), 2027. Accepted November 2026.</p>
+
+</div>
+</div>
 
 <div class="paper-box">
 <div class="paper-box-image"><span class="badge">StateSys 2026</span></div>
