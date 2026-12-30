@@ -1,0 +1,12 @@
+<article class="academic-paper" id="{{ include.paper.id }}">
+  <div class="paper-reference"><span class="paper-venue">{{ include.paper.venue_short | escape }}</span><span class="paper-year">{{ include.paper.year }}</span></div>
+  <div class="paper-content">
+  <h3 class="paper-title">{{ include.paper.title | escape }}</h3>
+  <div class="paper-authors">{{ include.paper.authors | markdownify }}</div>
+  <div class="paper-details">
+    {% if include.paper.url != '' %}<a class="paper-link" href="{{ include.paper.url | escape }}" aria-label="Paper: {{ include.paper.title | escape }}">Paper <span aria-hidden="true">↗</span></a>{% endif %}
+    {% if include.paper.accepted_month %}<span class="paper-status">Accepted · <time datetime="{{ include.paper.accepted_month }}">{{ include.paper.accepted_month | append: '-01' | date: '%b %Y' }}</time></span>{% elsif include.paper.venue_note != '' %}<span class="paper-note">{{ include.paper.venue_note | escape }}</span>{% endif %}
+  </div>
+  {% if include.paper.recognition != '' %}<p class="paper-recognition">{{ include.paper.recognition }}</p>{% endif %}
+  </div>
+</article>

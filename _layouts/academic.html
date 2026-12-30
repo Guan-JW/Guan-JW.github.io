@@ -1,0 +1,27 @@
+---
+layout: compress
+---
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  {% include head.html %}
+  <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="academic-site">
+  <a class="academic-skip" href="#content">Skip to content</a>
+  <header class="academic-header academic-width">
+    <a class="academic-wordmark" href="{{ '/' | relative_url }}">Jiawei Guan</a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}" {% if page.academic_home %}aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/publications/' | relative_url }}" {% if page.url == '/publications/' %}aria-current="page"{% endif %}>Publications</a>
+      <a href="{{ '/#honors-and-awards' | relative_url }}">Honors</a>
+      {% if site.blog_enabled %}<a href="{{ '/blog/' | relative_url }}">Blog</a>{% endif %}
+    </nav>
+  </header>
+  <main id="content" class="academic-width academic-content">{{ content }}</main>
+  <footer class="academic-width academic-footer">
+    <span>&copy; {{ site.time | date: '%Y' }} Jiawei Guan</span>
+  </footer>
+</body>
+</html>
