@@ -28,7 +28,7 @@ News
 <div class="news-container" markdown="1" tabindex="0" role="region" aria-labelledby="news">
 
 - 🎉 **2026.12:** Our paper [TetraMLA: A Runtime for Direct INT4 Multi-Head Latent Attention on Tensor Cores](#pub-tetramla) was accepted to **ASPLOS 2027**.
-- 🎉 **2026.12:** Our paper [µ-ZERO: ZERO-ANCHORED LOG COMPANDING FOR KV CACHE QUANTIZATION](#pub-mu-zero) was accepted to **ICLR 2027**.
+- 🎉 **2026.12:** Our paper [µ-ZERO: Zero-Anchored Log Companding for KV Cache Quantization](#pub-mu-zero) was accepted to **ICLR 2027**.
 - 🎉 **2026.12:** Our paper [Losslessly Compressed Tensor Representations and Storage System Optimization for Large Language Model Inference](#pub-lossless-tensors) was accepted to **Acta Electronica Sinica**.
 - 🎉 **2026.11:** Our paper [MemRift: A Runtime for Efficient Lossless Compression in On-Device LLM Learning with Unified Memory](#pub-memrift) was accepted to **CGO 2027**.
 
@@ -64,7 +64,7 @@ Publications
 <div class="paper-box-image"><span class="badge">ICLR 2027</span></div>
 <div class="paper-box-text" markdown="1">
 
-<p class="pub-title">µ-ZERO: ZERO-ANCHORED LOG COMPANDING FOR KV CACHE QUANTIZATION</p>
+<p class="pub-title">µ-ZERO: Zero-Anchored Log Companding for KV Cache Quantization</p>
 
 **Jiawei Guan**, Feng Zhang, Jiesong Liu, Xipeng Shen
 
@@ -79,9 +79,9 @@ Publications
 
 <p class="pub-title">Losslessly Compressed Tensor Representations and Storage System Optimization for Large Language Model Inference</p>
 
-<strong>Jiawei Guan</strong><sup>1,2,3</sup>, Feng Zhang<sup>1,2,3*</sup>, Qingfeng Tang<sup>4</sup>, Xiaoyong Du
+**Jiawei Guan**, Feng Zhang, Qingfeng Tang, Xiaoyong Du
 
-<p class="pub-venue">Acta Electronica Sinica. Accepted December 2026. * Corresponding author.</p>
+<p class="pub-venue">Acta Electronica Sinica. Accepted December 2026.</p>
 
 </div>
 </div>
