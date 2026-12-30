@@ -6,7 +6,6 @@
   --line: #e7e9f0;
   --accent: #c3774c;
   --warm-ink: #8a542f;
-  --warm-mark: #c7906c;
   margin: 0;
   padding: 0;
   background: #fff;
@@ -26,10 +25,6 @@
 }
 .academic-site h1 { font-size: 36px; font-weight: 650; letter-spacing: -1.1px; margin: 0 0 5px; }
 .academic-site h2 { font-size: 22px; font-weight: 620; letter-spacing: -0.4px; margin: 44px 0 19px; }
-.academic-content > h2::before, .section-heading h2::before {
-  content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
-  background: #c6cbed; margin: 0 11px 4px 0;
-}
 .academic-site p { margin: 0 0 14px; }
 .academic-site li { margin-bottom: 7px; }
 .academic-site ul { padding-left: 19px; }
@@ -49,15 +44,15 @@
 .academic-contact a { border-bottom: 1px solid #dfe2f3; padding-bottom: 1px; }
 .academic-news { padding: 0 !important; list-style: none; margin: 0; }
 .academic-news li { display: grid; grid-template-columns: 88px minmax(0,1fr); gap: 16px; margin-bottom: 10px; }
-.academic-news time { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.academic-news time { color: var(--muted); font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums; padding-top: 1px; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; margin: 44px 0 23px; }
 .section-heading h2 { margin: 0; }
 .all-publications { font-size: 13px; white-space: nowrap; }
-.academic-paper { display: grid; grid-template-columns: 106px minmax(0, 1fr); gap: 22px; margin: 0; padding: 21px 0; border-bottom: 1px solid var(--line); }
+.academic-paper { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 22px; margin: 0; padding: 21px 0; border-bottom: 1px solid var(--line); }
 .section-heading + .academic-paper { padding-top: 0; }
 .paper-reference { padding-top: 2px; line-height: 1.5; }
-.paper-venue { display: block; font-size: 12px; font-weight: 650; color: var(--link); }
-.paper-year { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; }
+.paper-venue { display: block; font-size: 14px; font-weight: 650; color: var(--link); }
+.paper-year { display: block; font-size: 14px; font-weight: 500; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; }
 .paper-title { font-size: 16px; font-weight: 620; line-height: 1.5 !important; margin: 0 0 6px; }
 .paper-authors { font-size: 13px; color: var(--muted); line-height: 1.7; }
 .paper-authors p { margin: 0 0 5px; }
@@ -68,7 +63,6 @@
 .paper-link span { font-size: 11px; }
 .paper-note { color: var(--muted); }
 .paper-status { display: inline-flex; align-items: baseline; gap: 4px; color: var(--warm-ink); }
-.paper-status::before { content: ""; width: 5px; height: 5px; align-self: center; border-radius: 50%; background: var(--warm-mark); margin-right: 3px; }
 .paper-recognition { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: #945728; margin: 5px 0 0 !important; }
 .publications-intro { margin: 0 0 26px; }
 .publications-intro h1 { margin-bottom: 12px; }
@@ -92,11 +86,11 @@
   .intro-copy h1 { font-size: 29px; }
   .intro-copy .intro-role { min-height: 50px; margin-bottom: 22px !important; }
   .intro-portrait { position: absolute; right: 4px; top: 0; margin: 0; width: 84px; height: 105px; border-radius: 8px; box-shadow: 5px 5px 0 #f1f2fa; }
-  .academic-news li { grid-template-columns: 70px minmax(0,1fr); gap: 10px; }
-  .academic-news time { font-size: 12px; padding-top: 3px; }
+  .academic-news li { grid-template-columns: 78px minmax(0,1fr); gap: 10px; }
+  .academic-news time { font-size: 13px; padding-top: 2px; }
   .academic-site h2 { font-size: 21px; }
   .academic-paper { grid-template-columns: minmax(0,1fr); gap: 7px; padding-block: 20px; }
-  .paper-reference { display: flex; align-items: baseline; gap: 8px; padding: 0; }
+  .paper-reference { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; padding: 0; }
   .paper-year { margin-top: 0; }
   .paper-title { font-size: 15px; }
 }
